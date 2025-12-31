@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Diseño Blanco, Negro y Gris</title>
+    <style>
+        :root {
+            --blanco: #ffffff;
+            --negro: #000000;
+            --gris-claro: #e5e5e5;
+            --gris-medio: #b0b0b0;
+            --gris-oscuro: #444444;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background-color: var(--blanco);
+            color: var(--negro);
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: var(--negro);
+            color: var(--blanco);
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: var(--gris-oscuro);
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: var(--blanco);
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: var(--gris-claro);
+        }
+
+        main {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        section {
+            margin-bottom: 30px;
+            padding: 20px;
+            border: 1px solid var(--gris-claro);
+            background-color: #fafafa;
+        }
+
+        h2 {
+            border-bottom: 2px solid var(--gris-medio);
+            margin-bottom: 15px;
+            padding-bottom: 5px;
+        }
+
+        button {
+            background-color: var(--gris-oscuro);
+            color: var(--blanco);
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        button:hover {
+            background-color: var(--negro);
+        }
+
+        footer {
+            background-color: var(--negro);
+            color: var(--gris-claro);
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Diseño Minimalista</h1>
+        <p>Paleta Blanco · Negro · Gris</p>
+    </header>
+
+    <nav>
+        <a href="#">Inicio</a>
+        <a href="#">Servicios</a>
+        <a href="#">Contacto</a>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Sobre el proyecto</h2>
+            <p>
+                Este diseño utiliza una paleta monocromática para mantener
+                elegancia, claridad y buena legibilidad.
+            </p>
+            <button>Leer más</button>
+        </section>
+
+        <section>
+            <h2>Ventajas</h2>
+            <ul>
+                <li>Alta legibilidad</li>
+                <li>Diseño profesional</li>
+                <li>Fácil de mantener</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 - Diseño en Blanco, Negro y Gris</p>
+    </footer>
+
+</body>
+</html>
